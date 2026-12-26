@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>FlowDrop</title>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0B7A71"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="55.5" fill="none" stroke="#08675F" stroke-opacity=".6"/>
+  <g transform="translate(48 48) scale(10)"><path d="M1.2 12.3a6.8 2.3 0 1 0 13.6 0a6.8 2.3 0 1 0 -13.6 0" fill="none" stroke="#9FE3D8" stroke-width="1.5"/><path d="M8 0.6Q9.91 3 11.03 5.85A3.5 3.5 0 1 1 4.97 5.85Q6.09 3 8 0.6Z" fill="#FFFFFF" stroke="#0B7A71" stroke-width="1.6" paint-order="stroke"/></g>
+</svg>

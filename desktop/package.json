@@ -1,0 +1,32 @@
+{
+  "name": "flowdrop",
+  "productName": "FlowDrop",
+  "version": "0.1.0",
+  "description": "Partage de fichiers local, sans Internet, façon AirDrop.",
+  "private": true,
+  "main": "./out/main/index.js",
+  "author": "FlowDrop",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "build": "npm run typecheck && electron-vite build",
+    "start": "electron-vite preview",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win nsis portable",
+    "dist:mac": "npm run build && electron-builder --mac dmg",
+    "dist:linux": "npm run build && electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1",
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

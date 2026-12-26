@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/renderer/styles.css"
+        ],
+        "createdAt": "2026-12-06T17:33:23.566Z",
+        "reason": "Indicateur de sélection court de la barre latérale, comme le NavigationView de Windows 11 ; présent dans les maquettes validées par l'utilisateur (A01-A23)"
+      }
+    ]
+  }
+}

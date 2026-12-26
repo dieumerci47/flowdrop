@@ -1,0 +1,32 @@
+appId: com.flowdrop.desktop
+productName: FlowDrop
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**
+  - package.json
+asar: true
+win:
+  target:
+    - nsis
+    - portable
+portable:
+  artifactName: FlowDrop-Portable-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: FlowDrop-Setup-${version}.${ext}
+mac:
+  target:
+    - dmg
+  category: public.app-category.utilities
+  artifactName: FlowDrop-${version}.${ext}
+dmg:
+  title: FlowDrop ${version}
+linux:
+  target:
+    - AppImage
+  category: Utility
+  artifactName: FlowDrop-${version}.${ext}

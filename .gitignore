@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+
+# Outils locaux
+.claude/settings.local.json
+**/.impeccable/hook.cache.json
